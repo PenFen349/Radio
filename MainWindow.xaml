@@ -4,9 +4,12 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Radio"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
-
+         mc:Ignorable="d"
+        Title="Grid" Height="327" Width="525">
+    <Grid x:Name="grid1">
+        <TextBlock Text="URL-адресс радиостанции" Margin="0,40,0,250" FontSize="12" HorizontalAlignment="Center"/>
+        <TextBox x:Name="URLRadio" Width="290" Height="30" VerticalAlignment="Top" Margin="60" HorizontalAlignment="Center" />
+        <Button x:Name="button1"  Width="100" Height="50" Content="Start" Click="Button_Click_start" Margin="75,107,264,106" />
+        <Button x:Name="button2"  Width="100" Height="50" Content="Stop" Click="Button_Click_stop" Margin="264,107,75,106" />
     </Grid>
 </Window>

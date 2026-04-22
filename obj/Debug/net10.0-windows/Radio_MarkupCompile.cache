@@ -1,20 +1,20 @@
 ﻿Radio
-1.0.0.0
+
 
 winexe
 C#
 .cs
-C:\Users\VARVAR_01\OneDrive\Desktop\Students\project Visual Studio Code\Технологии програмирования\Radio\obj\Debug\net10.0-windows\
+C:\Users\VARVAR_01\source\repos\Radio\obj\Debug\net10.0-windows\
 Radio
 none
 false
 TRACE;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
-C:\Users\VARVAR_01\OneDrive\Desktop\Students\project Visual Studio Code\Технологии програмирования\Radio\App.xaml
+C:\Users\VARVAR_01\source\repos\Radio\App.xaml
 11407045341
 
-61483439547
+4-1887738978
 220-1699957562
 MainWindow.xaml;
 
-True
+False
 

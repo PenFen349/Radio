@@ -247,11 +247,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\VARVAR_01\\OneDrive\\Desktop\\Students\\project Visual Studio Code\\Технологии програмирования\\Radio\\Radio.csproj",
+      "projectUniqueName": "C:\\Users\\VARVAR_01\\source\\repos\\Radio\\Radio.csproj",
       "projectName": "Radio",
-      "projectPath": "C:\\Users\\VARVAR_01\\OneDrive\\Desktop\\Students\\project Visual Studio Code\\Технологии програмирования\\Radio\\Radio.csproj",
+      "projectPath": "C:\\Users\\VARVAR_01\\source\\repos\\Radio\\Radio.csproj",
       "packagesPath": "C:\\Users\\VARVAR_01\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\VARVAR_01\\OneDrive\\Desktop\\Students\\project Visual Studio Code\\Технологии програмирования\\Radio\\obj\\",
+      "outputPath": "C:\\Users\\VARVAR_01\\source\\repos\\Radio\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
